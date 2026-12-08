@@ -1,0 +1,24 @@
+title: { pt: "Realte", en: "Realte" }
+type: design
+year: 2026
+rank: 1 # trabalhos mais recentes: vêm antes dos outros de 2026
+featured: true
+icon: bed
+studio: true
+cover: cover.jpg
+coverAlt:
+  pt: "Cartão de visita verde da Realte sobre uma bandeja de madeira."
+  en: "Green Realte business card on a wooden tray."
+gallery:
+  - file: 01.jpg
+    alt: { pt: "Aviso de porta da Realte pendurado em uma maçaneta.", en: "Realte door hanger on a door handle." }
+  - file: 02.jpg
+    alt: { pt: "Logotipo da Realte com a área de proteção demarcada.", en: "Realte logo with its clear space marked." }
+  - file: 04.jpg
+    alt: { pt: "Cartão de visita verde da Realte sobre uma bandeja de madeira.", en: "Green Realte business card on a wooden tray." }
+  - file: 05.jpg
+    alt: { pt: "Página de links da Realte em um celular.", en: "Realte link page on a phone." }
+  - file: 07.jpg
+    alt: { pt: "Cartões de boas-vindas da Realte em um suporte de madeira.", en: "Realte welcome cards in a wooden holder." }
+  - file: 08.jpg
+    alt: { pt: "Perfil da Realte em rede social.", en: "Realte social media profile." }

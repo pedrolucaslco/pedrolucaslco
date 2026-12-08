@@ -1,0 +1,17 @@
+title: { pt: "Catálogo digital Santa Rosa", en: "Santa Rosa digital catalog" }
+summary:
+  pt: "Catálogo de semijoias com pedidos pelo WhatsApp e painel administrativo próprio."
+  en: "Jewelry catalog with ordering over WhatsApp and a custom admin panel."
+type: dev
+year: 2026
+icon: diamond
+featured: true
+client: "Santa Rosa"
+stack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Vercel"]
+links:
+  - { label: "Site", url: "https://santarosa-catalogo.vercel.app/" }
+  - { label: "GitHub", url: "https://github.com/pedrolucaslco/santarosa-catalogo" }
+cover: cover.jpg
+coverAlt:
+  pt: "Página inicial do catálogo Santa Rosa, com busca, banner da marca e a seção de kits de presentes."
+  en: "Santa Rosa catalog home page with search, brand banner and the gift kits section."

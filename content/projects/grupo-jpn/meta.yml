@@ -1,0 +1,24 @@
+title: { pt: "Grupo JPN", en: "Grupo JPN" }
+type: design
+year: 2026
+rank: 1 # trabalhos mais recentes: vêm antes dos outros de 2026
+featured: true
+icon: car
+studio: true
+cover: cover.jpg
+coverAlt:
+  pt: "Logotipo JPN sobre a foto da frente de um carro."
+  en: "JPN logo over a photo of the front of a car."
+gallery:
+  - file: 01.jpg
+    alt: { pt: "Duas bandeiras do Grupo JPN contra o céu.", en: "Two Grupo JPN flags against the sky." }
+  - file: 02.jpg
+    alt: { pt: "Cartões de visita azuis e brancos do Grupo JPN.", en: "Blue and white Grupo JPN business cards." }
+  - file: 03.jpg
+    alt: { pt: "Logotipo JPN sobre a foto da frente de um carro.", en: "JPN logo over a photo of the front of a car." }
+  - file: 04.jpg
+    alt: { pt: "Chaveiro metálico do Grupo JPN.", en: "Grupo JPN metal keychain." }
+  - file: 05.jpg
+    alt: { pt: "Banner suspenso do JPN Seguros e JPN Consórcio.", en: "Hanging banner for JPN Seguros and JPN Consórcio." }
+  - file: 06.jpg
+    alt: { pt: "Crachá do Grupo JPN com cordão.", en: "Grupo JPN ID badge with lanyard." }

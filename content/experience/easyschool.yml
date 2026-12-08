@@ -1,0 +1,80 @@
+id: easyschool
+name: "EasySchool"
+org: "Swisslink"
+url: "https://site.easyschool.com.br/"
+location: "Natal, RN"
+remote: false
+order: 1
+summary:
+  pt: "Edtech brasileira de gestão escolar usada por {users} usuários em mais de {schools} escolas."
+  en: "Brazilian school-management edtech used by {users} users across more than {schools} schools."
+roles:
+  - id: easyschool-dev
+    title: { pt: "Desenvolvedor Full Stack", en: "Full Stack Developer" }
+    start: "2023-01"
+    end: null
+    kind: full-time
+    skills: ["Laravel", "PHP", "SQL", "MySQL", "JavaScript", "UI", "UX", "Análise de dados"]
+    bullets:
+      - text:
+          pt: "Reduzo o tempo de execução e de carregamento das telas, otimizando consultas SQL pesadas, usando índices no banco, aplicando boas práticas de consulta e melhorando o bundle de recursos."
+          en: "Cut screen execution and load times by optimizing heavy SQL queries, using database indexes, applying query best practices and improving asset bundling."
+        tags: [dev]
+      - text:
+          pt: "Participo da migração contínua de um sistema com quase 30 anos, do PHP legado para o Laravel."
+          en: "Take part in the ongoing migration of a nearly 30-year-old system from legacy PHP to Laravel."
+        tags: [dev]
+      - text:
+          pt: "Desenvolvo novas funcionalidades e melhorias no sistema."
+          en: "Build new features and improvements for the system."
+        tags: [dev]
+      - text:
+          pt: "Aprimoro a interface e a usabilidade: transições, animações, ícones, menus e paginação."
+          en: "Refine the interface and usability: transitions, animations, icons, menus and pagination."
+        tags: [dev, ux, ui]
+      - text:
+          pt: "Ajusto e otimizo relatórios acadêmicos e financeiros, trabalhando com tratamento e análise de dados."
+          en: "Adjust and optimize academic and financial reports, working with data processing and analysis."
+        tags: [dev]
+      - text:
+          pt: "Uso IA diariamente no desenvolvimento, com diretrizes próprias que aprimoro a partir do que aprendi em design."
+          en: "Use AI daily in development, with my own guidelines that I keep refining with what I learned in design."
+        tags: [dev]
+  - id: easyschool-ux
+    title: { pt: "UX Designer", en: "UX Designer" }
+    start: "2022-11"
+    end: "2025-02"
+    kind: freelance
+    skills: ["WordPress", "Elementor", "Figma", "UX", "Estratégia de marketing"]
+    bullets:
+      - text:
+          pt: "Reestruturei o site institucional da empresa, aprimorando a clareza da comunicação e o alinhamento com os objetivos de negócio."
+          en: "Restructured the company's institutional website, improving communication clarity and alignment with business goals."
+        tags: [ux, ui, design]
+      - text:
+          pt: "Apliquei e refinei a identidade visual para fortalecer a credibilidade da marca e a percepção de valor."
+          en: "Applied and refined the visual identity to strengthen brand credibility and perceived value."
+        tags: [design, brand]
+      - text:
+          pt: "Contribuí para o aumento na captação de leads e para o fortalecimento da presença digital da empresa."
+          en: "Contributed to increased lead generation and a stronger digital presence for the company."
+        tags: [ux, design]
+  - id: easyschool-design
+    title: { pt: "Designer Gráfico", en: "Graphic Designer" }
+    start: "2022-11"
+    end: "2025-02"
+    kind: freelance
+    skills: ["Figma", "Identidade visual", "Mídias sociais", "Gestão de projetos"]
+    bullets:
+      - text:
+          pt: "Expandi a identidade visual existente do EasySchool, criando materiais gráficos e conteúdos para redes sociais que reforçaram a percepção da marca e seu posicionamento estratégico."
+          en: "Expanded EasySchool's existing visual identity, creating graphic materials and social media content that reinforced brand perception and strategic positioning."
+        tags: [design, brand, social]
+      - text:
+          pt: "Melhorei a comunicação visual da empresa, alinhando design e conteúdo aos objetivos de negócio e ampliando a presença digital."
+          en: "Improved the company's visual communication, aligning design and content with business goals and expanding its digital presence."
+        tags: [design, brand, social]
+      - text:
+          pt: "Gerenciei projetos de forma autônoma, cumprindo prazos e garantindo a satisfação do cliente."
+          en: "Managed projects independently, meeting deadlines and ensuring client satisfaction."
+        tags: [design]

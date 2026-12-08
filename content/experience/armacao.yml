@@ -1,0 +1,21 @@
+id: armacao
+name: "Armação Propaganda"
+location: "Rio Grande do Norte"
+remote: false
+order: 4
+roles:
+  - id: armacao-art-director
+    title: { pt: "Diretor de Arte", en: "Art Director" }
+    start: "2021-09"
+    end: "2022-12"
+    kind: full-time
+    skills: ["Mídias sociais", "Estratégia de marketing", "Adobe Illustrator", "Adobe Photoshop", "Design gráfico"]
+    bullets:
+      - text:
+          pt: "Criei posts e artes para redes sociais, garantindo uma presença digital marcante para os clientes da agência."
+          en: "Created social media posts and artwork, ensuring a strong digital presence for the agency's clients."
+        tags: [design, social, brand]
+      - text:
+          pt: "Participei de reuniões estratégicas de posicionamento digital dos clientes, contribuindo para o engajamento e o alcance de seus perfis."
+          en: "Took part in strategic meetings on clients' digital positioning, contributing to engagement and profile reach."
+        tags: [design, brand, social]

@@ -1,0 +1,21 @@
+degrees:
+  - school: "Universidade Potiguar (UnP)"
+    title: { pt: "Tecnólogo em Design Gráfico", en: "Associate degree in Graphic Design" }
+    start: "2022-03"
+    end: "2024-01"
+  - school: "Instituto Federal do Rio Grande do Norte (IFRN)"
+    title: { pt: "Curso técnico em Desenvolvimento Web", en: "Technical course in Web Development" }
+    start: "2017-03"
+    end: "2021-04"
+certifications:
+  - title: { pt: "Microsoft Power BI para Business Intelligence e Data Science", en: "Microsoft Power BI for Business Intelligence and Data Science" }
+    status: in-progress
+  - title: { pt: "Curso de Fundamentos do Design Gráfico", en: "Graphic Design Fundamentals course" }
+  - title: { pt: "Curso de Design Thinking para Educadores", en: "Design Thinking for Educators course" }
+  - title: { pt: "Curso de WordPress Básico", en: "Basic WordPress course" }
+  - title: { pt: "Apresentação de Projeto na Mostra de Ciência e Tecnologia da Zona Norte de Natal (VI MOCITECZN)", en: "Project presentation at the Natal North Zone Science and Technology Show (VI MOCITECZN)" }
+languages:
+  - name: { pt: "Português", en: "Portuguese" }
+    level: { pt: "Nativo", en: "Native" }
+  - name: { pt: "Inglês", en: "English" }
+    level: { pt: "Intermediário (leitura e comunicação técnica)", en: "Intermediate (reading and technical communication)" }

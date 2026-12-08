@@ -1,0 +1,16 @@
+title: { pt: "NoisePlayer", en: "NoisePlayer" }
+summary:
+  pt: "Gerador de ruídos de fundo online para relaxar, focar e reduzir sons desagradáveis."
+  en: "Online background noise generator to relax, focus and tune out unpleasant sounds."
+type: tool
+year: 2023
+icon: wave-sine
+featured: true
+stack: ["React", "Tailwind CSS"]
+links:
+  - { label: "Demo", url: "https://noise-player-pedrolucaslco.vercel.app/" }
+  - { label: "GitHub", url: "https://github.com/pedrolucaslco/NoisePlayer" }
+cover: cover.png
+coverAlt:
+  pt: "Interface do NoisePlayer em celular, tablet e notebook, com ruídos por frequência e sons ambiente."
+  en: "NoisePlayer interface on phone, tablet and laptop, with frequency noises and ambient sounds."

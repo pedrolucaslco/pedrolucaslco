@@ -1,0 +1,24 @@
+title: { pt: "JetCred", en: "JetCred" }
+type: design
+year: 2026
+rank: 1 # trabalhos mais recentes: vêm antes dos outros de 2026
+featured: true
+icon: credit-card
+studio: true
+cover: cover.jpg
+coverAlt:
+  pt: "Nome JetCred sobre formas tridimensionais roxas."
+  en: "JetCred wordmark over purple three-dimensional shapes."
+gallery:
+  - file: 01.jpg
+    alt: { pt: "Nome JetCred sobre formas tridimensionais roxas.", en: "JetCred wordmark over purple three-dimensional shapes." }
+  - file: 02.jpg
+    alt: { pt: "Mosaico de cartões de visita da JetCred em claro e escuro.", en: "Mosaic of light and dark JetCred business cards." }
+  - file: 03.jpg
+    alt: { pt: "Crachá da JetCred com foto e cargo.", en: "JetCred ID badge with photo and job title." }
+  - file: 04.jpg
+    alt: { pt: "Paleta de cores da JetCred: azul escuro, violeta e branco.", en: "JetCred color palette: dark blue, violet and white." }
+  - file: 05.jpg
+    alt: { pt: "Logotipo da JetCred com a área de proteção demarcada.", en: "JetCred logo with its clear space marked." }
+  - file: 06.jpg
+    alt: { pt: "Frente e verso do cartão de visita da JetCred.", en: "Front and back of the JetCred business card." }

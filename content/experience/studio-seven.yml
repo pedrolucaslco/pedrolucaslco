@@ -1,0 +1,32 @@
+id: studio-seven
+name: "Studio Seven"
+url: "https://www.instagram.com/_studiosevendesign/"
+remote: false
+order: 2
+summary:
+  pt: "Minha agência de design. Atendo pequenos clientes com identidade visual e redes sociais."
+  en: "My design studio. I work with small clients on visual identity and social media."
+roles:
+  - id: studio-seven-founder
+    title: { pt: "Designer", en: "Designer" }
+    start: "2020-07"
+    end: null
+    kind: own-business
+    skills: ["Design gráfico", "Identidade visual", "Mídias sociais", "Estratégia de marketing", "Figma"]
+    bullets:
+      - text:
+          pt: "Comecei oferecendo cartões de visita e materiais de papelaria e evoluí para o desenvolvimento de identidades visuais e a gestão de mídias sociais."
+          en: "Started with business cards and stationery and grew into visual identity development and social media management."
+        tags: [design, brand, social]
+      - text:
+          pt: "Criei conteúdos e estratégias visuais que ampliaram a presença digital e o engajamento dos clientes, com foco na percepção de marca."
+          en: "Created content and visual strategies that increased clients' digital presence and engagement, focused on brand perception."
+        tags: [design, brand, social]
+      - text:
+          pt: "Gerencio projetos de design e social media de forma autônoma, cumprindo prazos e contribuindo para o sucesso e a satisfação dos clientes."
+          en: "Manage design and social media projects independently, delivering on time and contributing to client success and satisfaction."
+        tags: [design, social]
+      - text:
+          pt: "Acompanhei o desempenho das campanhas e ajustei estratégias, gerando resultados mensuráveis para o crescimento das marcas."
+          en: "Tracked campaign performance and adjusted strategies, generating measurable results for brand growth."
+        tags: [design, brand, social]

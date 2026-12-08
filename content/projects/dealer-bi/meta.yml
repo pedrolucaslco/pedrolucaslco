@@ -1,0 +1,24 @@
+title: { pt: "Dealer BI", en: "Dealer BI" }
+type: design
+year: 2026
+rank: 1 # trabalhos mais recentes: vêm antes dos outros de 2026
+featured: true
+icon: chart-bar
+studio: true
+cover: cover.jpg
+coverAlt:
+  pt: "Símbolo da Dealer BI sobre um gráfico de linhas."
+  en: "Dealer BI symbol over a line chart."
+gallery:
+  - file: 01.jpg
+    alt: { pt: "Composição em diagonal com cartões de visita escuros da Dealer BI.", en: "Diagonal composition of dark Dealer BI business cards." }
+  - file: 02.jpg
+    alt: { pt: "Publicação e story da Dealer BI para redes sociais.", en: "Dealer BI social media post and story." }
+  - file: 03.jpg
+    alt: { pt: "Ícone do aplicativo Dealer BI na tela de um celular.", en: "Dealer BI app icon on a phone screen." }
+  - file: 04.jpg
+    alt: { pt: "Símbolo da Dealer BI sobre um gráfico de linhas.", en: "Dealer BI symbol over a line chart." }
+  - file: 05.jpg
+    alt: { pt: "Frente e verso do cartão de visita da Dealer BI.", en: "Front and back of the Dealer BI business card." }
+  - file: 06.jpg
+    alt: { pt: "Tela de login da Dealer BI em um notebook segurado por uma mão.", en: "Dealer BI login screen on a laptop held by a hand." }

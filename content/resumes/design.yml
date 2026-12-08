@@ -1,0 +1,22 @@
+id: design
+label: { pt: "Designer (Marca e UX/UI)", en: "Designer (Brand and UX/UI)" }
+headline:
+  pt: "Designer de marca e UX/UI com formação em desenvolvimento"
+  en: "Brand and UX/UI designer with a development background"
+summary:
+  pt:
+    - "Designer com mais de {designYears} anos de experiência em identidade visual, redes sociais e UX/UI, à frente do Studio Seven. Também atuo como desenvolvedor full stack no EasySchool, o que me permite levar o design do conceito à interface em produção."
+  en:
+    - "Designer with over {designYears} years of experience in visual identity, social media and UX/UI, running Studio Seven. I also work as a full stack developer at EasySchool, which lets me carry design from concept to the interface in production."
+tags: [design, brand, social, ux, ui, editorial]
+roles:
+  - { id: studio-seven-founder, maxBullets: 4 }
+  - { id: easyschool-design, maxBullets: 3 }
+  - { id: easyschool-ux, maxBullets: 3 }
+  - { id: easyschool-dev, maxBullets: 0 }
+  - { id: reboucas-graphic, maxBullets: 3 }
+  - { id: reboucas-ui, maxBullets: 2 }
+  - { id: reboucas-layout, maxBullets: 1 }
+  - { id: armacao-art-director, maxBullets: 2 }
+projects: [souza-vidracaria, noiseplayer, clinica-marilia]
+skillGroups: [design, frontend]

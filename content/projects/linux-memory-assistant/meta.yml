@@ -1,0 +1,10 @@
+title: { pt: "Linux Memory Assistant", en: "Linux Memory Assistant" }
+summary:
+  pt: "Utilitário leve para Linux que avisa quando o uso de memória fica alto."
+  en: "Lightweight Linux helper that alerts you when memory usage gets too high."
+type: tool
+year: 2025
+icon: cpu
+featured: false
+links:
+  - { label: "GitHub", url: "https://github.com/pedrolucaslco/linux-memory-assistant" }

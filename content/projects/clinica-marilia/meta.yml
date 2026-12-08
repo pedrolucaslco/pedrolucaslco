@@ -1,0 +1,14 @@
+title: { pt: "Clínica Marília", en: "Clínica Marília" }
+summary:
+  pt: "Landing page e painel administrativo para uma clínica odontológica."
+  en: "Landing page and admin dashboard for a dental clinic."
+type: dev
+year: 2025
+icon: dental
+featured: true
+client: "Clínica Marília"
+stack: ["Laravel", "Bootstrap 5", "JavaScript"]
+cover: cover.jpg
+coverAlt:
+  pt: "Landing page da Clínica Odontológica Marília, com seção principal e lista de procedimentos."
+  en: "Landing page of Clínica Odontológica Marília, with the hero section and list of procedures."

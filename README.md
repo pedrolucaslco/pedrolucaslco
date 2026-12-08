@@ -1,6 +1,6 @@
 # Pedro Lucas
 
-I am a Fullstack Developer at EasySchool, a school management system by Swisslink used by over 450,000 users across Brazil. I work on developing solutions focused on user experience and process optimization, making daily school operations more agile and efficient.
+I am a Fullstack Developer at EasySchool, a school management system by Swisslink used by over 150,000 users across more than 100 schools in Brazil. I work on developing solutions focused on user experience and process optimization, making daily school operations more agile and efficient.
 
 I have over 5 years of experience in graphic design and UX/UI, working with visual identities, digital products, and communication strategies. I combine technology and design to deliver functional, fast, and visually consistent solutions aligned with business goals, generating real value and a cohesive user experience.
 

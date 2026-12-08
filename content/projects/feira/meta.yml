@@ -1,0 +1,12 @@
+title: { pt: "Feira", en: "Feira" }
+summary:
+  pt: "PWA offline-first de lista de compras com controle de orçamento e compartilhamento em tempo real."
+  en: "Offline-first grocery list PWA with budget tracking and real-time sharing."
+type: dev
+year: 2026
+icon: shopping-cart
+featured: true
+stack: ["JavaScript", "IndexedDB", "Service Worker", "Supabase", "DaisyUI", "Tailwind CSS", "Vercel"]
+links:
+  - { label: "App", url: "https://feira-flame.vercel.app" }
+  - { label: "GitHub", url: "https://github.com/pedrolucaslco/feira" }

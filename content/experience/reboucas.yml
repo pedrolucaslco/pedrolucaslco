@@ -1,0 +1,55 @@
+id: reboucas
+name: "Editora e Clube Rebouças"
+
+remote: true
+order: 3
+roles:
+  - id: reboucas-graphic
+    title: { pt: "Designer Gráfico", en: "Graphic Designer" }
+    start: "2022-07"
+    end: "2023-04"
+    kind: freelance
+    skills: ["Design gráfico", "Mídias sociais", "Estratégia de marketing", "Figma", "Adobe Illustrator"]
+    bullets:
+      - text:
+          pt: "Defini e apliquei a estética visual das campanhas mensais, alinhando o design às metas de marketing do clube."
+          en: "Defined and applied the visual aesthetic of monthly campaigns, aligning design with the club's marketing goals."
+        tags: [design, brand]
+      - text:
+          pt: "Criei e otimizei posts para redes sociais e desenvolvi materiais gráficos impressos e digitais para as campanhas."
+          en: "Created and optimized social media posts and developed printed and digital materials for campaigns."
+        tags: [design, social]
+      - text:
+          pt: "Melhorei a presença digital da marca, aplicando boas práticas de design e estratégias de marketing para aumentar o engajamento e a percepção da marca."
+          en: "Improved the brand's digital presence by applying effective design practices and marketing strategies to increase engagement and brand perception."
+        tags: [design, brand, social]
+  - id: reboucas-ui
+    title: { pt: "Designer de Interface (UI)", en: "UI Designer" }
+    start: "2022-07"
+    end: "2023-04"
+    kind: freelance
+    skills: ["UX", "UI", "Figma"]
+    bullets:
+      - text:
+          pt: "Projetei landing pages para os lançamentos mensais de box de livros do clube."
+          en: "Designed landing pages for the club's monthly book box launches."
+        tags: [ui, ux, design]
+      - text:
+          pt: "Contribuí com interfaces atrativas e intuitivas que maximizaram a conversão de visitantes."
+          en: "Contributed attractive, intuitive interfaces that maximized visitor conversion."
+        tags: [ui, ux]
+  - id: reboucas-layout
+    title: { pt: "Diagramador de Livros", en: "Book Layout Designer" }
+    start: "2022-07"
+    end: "2023-01"
+    kind: freelance
+    skills: ["Design editorial", "Processo editorial", "Adobe InDesign"]
+    bullets:
+      - text:
+          pt: "Diagramei obras sobre a História do Brasil, aplicando a identidade visual do clube e garantindo uma experiência de leitura agradável aos assinantes."
+          en: "Laid out books on the History of Brazil, applying the club's visual identity and ensuring an enjoyable reading experience for subscribers."
+        tags: [design, editorial]
+      - text:
+          pt: "Colaborei com a equipe editorial para garantir a qualidade do conteúdo."
+          en: "Collaborated with the editorial team to ensure content quality."
+        tags: [editorial]

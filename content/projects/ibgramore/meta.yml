@@ -1,0 +1,16 @@
+title: { pt: "Site da Igreja Batista do Gramoré", en: "Gramoré Baptist Church website" }
+summary:
+  pt: "Site institucional com programação, células e séries de pregações."
+  en: "Institutional website with the schedule, home groups and sermon series."
+type: dev
+year: 2025
+icon: building-church
+stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"]
+links:
+  - { label: "Site", url: "https://ibgramore.vercel.app/" }
+  - { label: "GitHub", url: "https://github.com/pedrolucaslco/ibgramore" }
+cover: cover.jpg
+coverFocus: left
+coverAlt:
+  pt: "Seção de séries de pregações do site, com três capas de séries e botão para o YouTube."
+  en: "Sermon series section of the website, with three series covers and a YouTube button."

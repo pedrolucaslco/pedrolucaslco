@@ -1,0 +1,20 @@
+id: dev
+label: { pt: "Desenvolvedor Full Stack", en: "Full Stack Developer" }
+headline:
+  pt: "Desenvolvedor Full Stack com olhar de design"
+  en: "Full Stack Developer with a design-minded approach"
+summary:
+  pt:
+    - "Desenvolvedor full stack no EasySchool, sistema de gestão escolar usado por {users} usuários em mais de {schools} escolas. Trabalho com otimização de performance e migração de um sistema legado, com Laravel, JavaScript e MySQL, usando IA diariamente, e aplico minha formação em design e UX/UI para entregar soluções rápidas, funcionais e visualmente coerentes."
+  en:
+    - "Full stack developer at EasySchool, a school management system used by {users} users across more than {schools} schools. I work on performance optimization and the migration of a legacy system with Laravel, JavaScript and MySQL, using AI daily, and apply my design and UX/UI background to deliver fast, functional and visually consistent solutions."
+tags: [dev, ux, ui]
+roles:
+  - { id: easyschool-dev, maxBullets: 6 }
+  - { id: easyschool-ux, maxBullets: 2 }
+  - { id: easyschool-design, maxBullets: 0 }
+  - { id: studio-seven-founder, maxBullets: 0 }
+  - { id: reboucas-ui, maxBullets: 1 }
+  - { id: armacao-art-director, maxBullets: 0 }
+projects: [feira, santa-rosa-catalogo, clinica-marilia, noiseplayer]
+skillGroups: [backend, frontend, design]

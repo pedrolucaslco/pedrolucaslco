@@ -1,0 +1,19 @@
+title: { pt: "Souza Vidraçaria", en: "Souza Vidraçaria" }
+summary:
+  pt: "Identidade visual para uma empresa de esquadrias e vidraçaria."
+  en: "Visual identity for a window-frame and glazing company."
+type: design
+year: 2024
+icon: window
+featured: true
+studio: true
+client: "Souza Vidraçaria"
+stack: ["Figma"]
+credits:
+  - role: { pt: "Parceria", en: "Partner" }
+    name: "Letycia Pinheiro"
+    url: "https://portfolioletycia.carrd.co/"
+cover: cover.png
+coverAlt:
+  pt: "Identidade visual da Souza Vidraçaria: logotipo, paleta de cores, cartões de visita, perfil de rede social e aplicação em vitrine."
+  en: "Souza Vidraçaria visual identity: logo, color palette, business cards, social media profile and storefront application."

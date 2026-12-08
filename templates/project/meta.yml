@@ -1,0 +1,22 @@
+# Copie esta pasta para content/projects/<slug>/ (slug em kebab-case).
+# Campos bilíngues sempre têm pt e en. Veja AGENTS.md para as regras.
+title: { pt: "", en: "" }
+summary:                # 1 frase, sem ponto final obrigatório
+  pt: ""
+  en: ""
+type: dev               # dev | design | tool
+year: 2026
+icon: folder            # ícone Tabler; opções em lib/project-icons.ts
+featured: false         # true = aparece na home (máx. 5 aparecem)
+draft: true             # deixe true até ter descrição, links e, se possível, imagem
+status: live            # live | archived | wip
+studio: false           # true = trabalho feito pelo Studio Seven (aparece em /studio-seven)
+# client: "Nome do cliente"      # só se o cliente autorizou aparecer
+stack: []               # ex.: ["Laravel", "MySQL"]
+links: []               # ex.: [{ label: "GitHub", url: "https://github.com/..." }]
+# credits:              # parcerias
+#   - role: { pt: "Design em parceria com", en: "Designed together with" }
+#     name: "Fulano"
+#     url: "https://..."
+# cover: cover.png      # arquivo dentro de assets/
+# coverAlt: { pt: "Descreva a imagem", en: "Describe the image" }   # obrigatório se houver cover

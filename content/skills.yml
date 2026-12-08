@@ -1,0 +1,37 @@
+# Primary stack (from the GitHub profile). Used on the site and in resumes.
+groups:
+  - id: backend
+    label: { pt: "Back-end", en: "Backend" }
+    items: ["PHP", "Laravel", "MySQL", "SQLite", "Supabase", "Python"]
+  - id: frontend
+    label: { pt: "Front-end", en: "Frontend" }
+    items: ["JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS", "DaisyUI"]
+  - id: design
+    label: { pt: "UX/UI e design", en: "UX/UI and design" }
+    items: ["Figma", "Adobe Illustrator", "Adobe Photoshop", "Adobe InDesign"]
+# Secondary tools and interests: site only, not in resumes.
+also:
+  - "HTML5"
+  - "Bootstrap"
+  - "Vue.js"
+  - "Angular.js"
+  - "jQuery"
+  - "Node.js"
+  - "Vite"
+  - "Prisma"
+  - "PostgreSQL"
+  - "Firebase"
+  - "AWS"
+  - "Vercel"
+  - "JWT"
+  - "Git"
+  - "GitHub"
+  - "Bash"
+  - "PowerShell"
+  - "Apache"
+  - "WordPress"
+  - "Insomnia"
+  - "Power BI"
+  - "Notion"
+  - "Canva"
+  - "Adobe Lightroom"

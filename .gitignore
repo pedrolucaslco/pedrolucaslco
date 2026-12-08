@@ -1,4 +1,6 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Originais das peças do Studio Seven (as versões publicadas ficam em content/projects/*/assets)
+/Studio Seven/
 
 # dependencies
 /node_modules
@@ -34,3 +36,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# private notes, raw sources, drafts (never commit)
+/.private/
+
+# synced from content/projects/*/assets by scripts/sync-assets.mjs
+/public/_content/

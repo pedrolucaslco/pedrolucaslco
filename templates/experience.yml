@@ -1,0 +1,22 @@
+# Copie para content/experience/<empresa>.yml. Uma empresa = um arquivo, com vários cargos.
+id: empresa
+name: "Empresa"
+# org: "Grupo controlador"
+# url: "https://..."
+location: "Cidade, UF"
+remote: false
+order: 5                # menor = aparece primeiro
+# summary: { pt: "", en: "" }        # aceita {users} {schools} {designYears} {devYears}
+roles:
+  - id: empresa-cargo   # único em todo o site
+    title: { pt: "", en: "" }
+    start: "2024-01"    # YYYY-MM
+    end: null           # null = atual
+    kind: full-time     # full-time | freelance | own-business
+    skills: []
+    bullets:
+      - text:
+          pt: ""        # ação + tecnologia + impacto. Sem números inventados.
+          en: ""
+        tags: [dev]     # dev ux ui design brand social editorial
+        # verified: false   # use false para sugestões da IA ainda não confirmadas por Pedro

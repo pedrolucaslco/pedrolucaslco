@@ -1,0 +1,28 @@
+name: "Studio Seven"
+tagline:
+  pt: "Estúdio de design de Pedro Lucas e Letycia."
+  en: "Design studio by Pedro Lucas and Letycia."
+# Paragraphs accept inline links: [label](https://…)
+about:
+  pt:
+    - "O Studio Seven é a agência de design que abri junto com minha esposa, [Letycia](https://portfolioletycia.carrd.co/). O trabalho começou com cartões de visita e materiais de papelaria e, com o tempo, passou a incluir identidades visuais completas e as redes sociais de pequenos negócios."
+    - "O processo vai do briefing à entrega, com acompanhamento do desempenho das campanhas e ajustes de estratégia para que cada marca cresça com consistência."
+  en:
+    - "Studio Seven is the design studio I opened together with my wife, [Letycia](https://portfolioletycia.carrd.co/). The work started with business cards and stationery and, over time, grew to include complete visual identities and social media for small businesses."
+    - "The process runs from brief to delivery, tracking campaign performance and adjusting strategy so each brand grows with consistency."
+services:
+  - { pt: "Identidade visual", en: "Visual identity" }
+  - { pt: "Papelaria e materiais impressos", en: "Stationery and print materials" }
+  - { pt: "Gestão de redes sociais: conteúdo e estratégia", en: "Social media management: content and strategy" }
+# Brands from the portfolio draft. Confirm each has permission before publishing (see docs/pendencias.md).
+clients:
+  - "Santa Rosa"
+  - "Dom Francis"
+  - "ClickAr"
+  - "Erik Morais"
+  - "Imperador Praia"
+  - "Giovanna Rodrigues"
+  - "Souza Vidraçaria"
+contact:
+  email: "pedrolucaslcosta@gmail.com"
+  instagram: "https://www.instagram.com/_studiosevendesign/"

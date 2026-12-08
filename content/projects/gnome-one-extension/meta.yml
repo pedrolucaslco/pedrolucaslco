@@ -1,0 +1,12 @@
+# DRAFT: waiting for a screenshot. Add assets/cover.png, fill cover/coverAlt, then set draft: false.
+title: { pt: "One Extension", en: "One Extension" }
+summary:
+  pt: "Extensão para GNOME Shell que reúne ferramentas do dia a dia em um só lugar."
+  en: "GNOME Shell extension that brings everyday tools together in one place."
+type: tool
+year: 2026
+icon: puzzle
+draft: true
+stack: ["JavaScript (GJS)", "GNOME Shell", "GTK 4 / libadwaita"]
+links:
+  - { label: "GitHub", url: "https://github.com/pedrolucaslco/gnome-one-extension" }

@@ -1,0 +1,53 @@
+name: "Pedro Lucas"
+location:
+  pt: "Natal, Rio Grande do Norte, Brasil"
+  en: "Natal, Rio Grande do Norte, Brazil"
+email: "pedrolucaslcosta@gmail.com"
+
+# Aceita links: [texto](https://…) ou [texto](/pagina/); em inglês as páginas internas começam com /en/.
+role:
+  pt: "Desenvolvedor no [EasySchool](https://www.easyschool.com.br) e designer no [Studio Seven](/studio-seven/)"
+  en: "Developer at [EasySchool](https://www.easyschool.com.br) and designer at [Studio Seven](/en/studio-seven/)"
+
+headline:
+  pt: "Designer & Developer"
+  en: "Designer & Developer"
+
+description:
+  pt: "Pedro Lucas — desenvolvedor full stack com olhar de design. Projetos e experiência."
+  en: "Pedro Lucas — full stack developer with a design-minded approach. Projects and experience."
+
+# Tokens: {users} {schools} {designYears} {devYears} come from `facts` below.
+bio:
+  pt:
+    - "Sou desenvolvedor full stack no EasySchool, sistema de gestão escolar da Swisslink usado por {users} usuários em mais de {schools} escolas do Brasil. Trabalho na evolução de um sistema com quase 30 anos em duas frentes: performance, do SQL ao carregamento das telas, e interface, com foco em usabilidade. Uso IA diariamente nesse processo."
+    - "Tenho mais de {designYears} anos de experiência em design gráfico e UX/UI, com identidades visuais, produtos digitais e estratégias de comunicação. Uno tecnologia e design para entregar soluções funcionais, rápidas e visualmente coerentes com os objetivos do negócio."
+    - "Também estou à frente do Studio Seven, agência de design onde atendo pequenos clientes com identidade visual e redes sociais."
+  en:
+    - "I'm a full stack developer at EasySchool, a school management system by Swisslink used by {users} users across more than {schools} schools in Brazil. I work on evolving a nearly 30-year-old system on two fronts: performance, from SQL to screen load times, and interface, focused on usability. I use AI daily in this process."
+    - "I have over {designYears} years of experience in graphic design and UX/UI, working with visual identities, digital products and communication strategies. I combine technology and design to deliver functional, fast and visually consistent solutions aligned with business goals."
+    - "I also run Studio Seven, a design studio where I work with small clients on visual identity and social media."
+
+# Anotação "à mão" ao lado da foto na home.
+note:
+  pt: "em Natal, RN"
+  en: "in Natal, Brazil"
+
+facts:
+  users: 150000
+  schools: 100
+  designSince: "2020-07"
+  devSince: "2023-01"
+
+photo:
+  file: avatar.jpg # derived from pfp-chale.jpg (square crop, 320px, metadata stripped)
+  alt:
+    pt: "Pedro Lucas, de óculos e jaqueta escura, com árvores ao fundo."
+    en: "Pedro Lucas, wearing glasses and a dark jacket, with trees in the background."
+
+links:
+  - { id: github, label: "GitHub", url: "https://github.com/pedrolucaslco" }
+  - { id: linkedin, label: "LinkedIn", url: "https://www.linkedin.com/in/pedrolucaslco/" }
+  - { id: instagram, label: "Instagram", url: "https://www.instagram.com/pedrolucaslco" }
+  - { id: studio, label: "Studio Seven", url: "https://www.instagram.com/_studiosevendesign/" }
+  - { id: email, label: "E-mail", url: "mailto:pedrolucaslcosta@gmail.com" }

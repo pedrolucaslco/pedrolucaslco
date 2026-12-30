@@ -15,7 +15,7 @@ type Dict = {
   langLabel: string
   footer: { rights: string }
   home: { featured: string; allWork: string; experience: string; fullExperience: string; studio: string; studioCta: string }
-  types: { dev: string; design: string; tool: string }
+  types: { dev: string; game: string; design: string; tool: string }
   work: { title: string; description: string; all: string; empty: string }
   project: { back: string; year: string; type: string; stack: string; client: string; links: string; untranslated: string; viewer: { zoom: string; close: string; previous: string; next: string } }
   experience: {
@@ -63,10 +63,10 @@ export const dict: Record<Lang, Dict> = {
       studio: 'Studio Seven',
       studioCta: 'Conhecer o estúdio',
     },
-    types: { dev: 'Desenvolvimento', design: 'Identidade visual', tool: 'Ferramenta' },
+    types: { dev: 'Desenvolvimento', game: 'Jogos', design: 'Identidade visual', tool: 'Ferramenta' },
     work: {
       title: 'Trabalhos',
-      description: 'Projetos de desenvolvimento, design e ferramentas.',
+      description: 'Projetos de desenvolvimento, jogos, design e ferramentas.',
       all: 'Todos',
       empty: 'Nenhum projeto nesta categoria ainda.',
     },
@@ -130,10 +130,10 @@ export const dict: Record<Lang, Dict> = {
       studio: 'Studio Seven',
       studioCta: 'About the studio',
     },
-    types: { dev: 'Development', design: 'Visual identity', tool: 'Tool' },
+    types: { dev: 'Development', game: 'Games', design: 'Visual identity', tool: 'Tool' },
     work: {
       title: 'Work',
-      description: 'Development, design and tool projects.',
+      description: 'Development, game, design and tool projects.',
       all: 'All',
       empty: 'No projects in this category yet.',
     },

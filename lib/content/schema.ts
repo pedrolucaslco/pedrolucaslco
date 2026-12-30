@@ -112,7 +112,7 @@ export const ProjectMeta = z.object({
   title: L,
   /** One-line subtitle. Leave out when the author's own text should stand alone. */
   summary: L.optional(),
-  type: z.enum(['dev', 'design', 'tool']),
+  type: z.enum(['dev', 'game', 'design', 'tool']),
   /** Leave out when not confirmed; undated projects are listed last. */
   year: z.number().int().min(2015).max(2100).optional(),
   /** Order inside the same year: higher comes first. */

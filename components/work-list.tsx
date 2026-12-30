@@ -10,7 +10,7 @@ export type WorkItem = {
   href: string
   title: string
   year?: number
-  type: 'dev' | 'design' | 'tool'
+  type: 'dev' | 'game' | 'design' | 'tool'
   typeLabel: string
   cover?: string
   coverFocus?: 'left' | 'center'

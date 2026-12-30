@@ -44,6 +44,7 @@ Idiomas: **português na raiz** (`/`), **inglês em `/en`**. Todo texto visível
 
 ## Como adicionar coisas
 
+- **Jogos**: `type: game` aparece como "Jogos" ("Games") e ganha filtro próprio em Trabalhos.
 - **Identidade visual**: `type: design` aparece como "Identidade visual". As peças vão em `assets/` e são listadas em `gallery` (arquivo + `alt` nos dois idiomas). `year` é opcional: omita se não estiver confirmado.
 - **Ícones**: biblioteca `@tabler/icons-react`. Todo projeto tem um `icon` no `meta.yml`; os nomes aceitos ficam em `lib/project-icons.ts` e o componente em `components/project-icon.tsx`.
 - **Projeto novo**: jogue notas e prints em `.private/inbox/` e rode `/novo-projeto <slug>`, ou copie `templates/project/` para `content/projects/<slug>/`. Comece com `draft: true`.

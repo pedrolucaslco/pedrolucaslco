@@ -23,6 +23,7 @@ export function WorkPage({ lang }: { lang: Lang }) {
           filters={[
             { value: 'all', label: d.work.all },
             { value: 'dev', label: d.types.dev },
+            { value: 'game', label: d.types.game },
             { value: 'design', label: d.types.design },
             { value: 'tool', label: d.types.tool },
           ]}

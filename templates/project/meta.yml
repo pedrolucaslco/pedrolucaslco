@@ -4,7 +4,7 @@ title: { pt: "", en: "" }
 summary:                # 1 frase, sem ponto final obrigatório
   pt: ""
   en: ""
-type: dev               # dev | design | tool
+type: dev               # dev | game | design | tool
 year: 2026
 icon: folder            # ícone Tabler; opções em lib/project-icons.ts
 featured: false         # true = aparece na home (máx. 5 aparecem)

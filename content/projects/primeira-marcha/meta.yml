@@ -1,0 +1,23 @@
+title: { pt: "Primeira Marcha", en: "Primeira Marcha" }
+summary:
+  pt: "Simulador de carro e trânsito no navegador para treinar teoria e prática de direção."
+  en: "Browser-based car and traffic simulator to practice driving theory and skills."
+type: game
+year: 2026
+icon: car
+featured: false
+draft: false
+stack: ["Three.js", "JavaScript", "ES Modules"]
+links:
+  - { label: "GitHub", url: "https://github.com/pedrolucaslco/primeira-marcha" }
+cover: cover.jpg
+coverAlt:
+  pt: "Tela inicial do Primeira Marcha, com o título, o menu e um carro ao entardecer com a pista molhada."
+  en: "Primeira Marcha start screen, with the title, the menu and a car at dusk on a wet road."
+gallery:
+  - file: 01.jpg
+    alt: { pt: "Tela Iniciar jogo, com a escolha da aula, do câmbio, do horário, do tempo e do trânsito.", en: "Start game screen, to choose the lesson, gearbox, time of day, weather and traffic." }
+  - file: 02.jpg
+    alt: { pt: "Visão de dentro do carro ao entardecer, com a pista molhada, o painel, o retrovisor e o minimapa.", en: "Cockpit view at dusk on a wet road, with the dashboard, rear-view mirror and minimap." }
+  - file: 03.jpg
+    alt: { pt: "Carro visto de trás à noite, com chuva, faróis acesos e outro carro adiante.", en: "Car seen from behind at night in the rain, with headlights on and another car ahead." }

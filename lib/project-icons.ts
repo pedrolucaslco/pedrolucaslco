@@ -11,6 +11,7 @@ export const PROJECT_ICONS = [
   'diamond',
   'folder',
   'gas-station',
+  'home-bolt',
   'puzzle',
   'shopping-cart',
   'wave-sine',

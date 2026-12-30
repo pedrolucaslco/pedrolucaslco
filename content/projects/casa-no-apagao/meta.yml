@@ -1,0 +1,23 @@
+title: { pt: "Casa no Apagão", en: "Casa no Apagão" }
+summary:
+  pt: "Jogo isométrico de sobrevivência para o navegador: uma família prepara a casa antes de a luz, a água e a internet pararem."
+  en: "Isometric survival game for the browser: a family prepares their house before the power, water and internet stop."
+type: game
+year: 2026
+icon: home-bolt
+featured: false
+draft: false
+stack: ["JavaScript", "Canvas 2D", "Playwright"]
+links:
+  - { label: "GitHub", url: "https://github.com/pedrolucaslco/casa-no-apagao" }
+cover: cover.jpg
+coverAlt:
+  pt: "Tela inicial do Casa no Apagão: o título, o menu e uma família diante de uma casa, em vista isométrica ao entardecer."
+  en: "Casa no Apagão start screen: the title, the menu and a family in front of a house, in an isometric view at dusk."
+gallery:
+  - file: 01.jpg
+    alt: { pt: "O pai diante da casa, em vista isométrica, com inventário, necessidades, missão atual e botões de ação na tela.", en: "The father in front of the house in isometric view, with the inventory, needs, current mission and action buttons on screen." }
+  - file: 02.jpg
+    alt: { pt: "Painel Sua casa, com o estado da família, a energia que entra e sai por hora e o saldo de consumo.", en: "Your house panel, showing the family's state, the energy coming in and going out per hour, and the balance." }
+  - file: 03.jpg
+    alt: { pt: "Lista de missões principais e secundárias, como garantir água, fazer um filtro de barro e montar uma despensa.", en: "List of main and side missions, such as securing water, making a clay filter and stocking the pantry." }

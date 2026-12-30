@@ -1,7 +1,7 @@
 title: { pt: "Catálogo digital Santa Rosa", en: "Santa Rosa digital catalog" }
 summary:
-  pt: "Catálogo de semijoias com pedidos pelo WhatsApp e painel administrativo próprio."
-  en: "Jewelry catalog with ordering over WhatsApp and a custom admin panel."
+  pt: "Catálogo de semijoias com carrinho que envia o pedido pelo WhatsApp e painel administrativo próprio."
+  en: "Jewelry catalog with a cart that sends the order over WhatsApp and a custom admin panel."
 type: dev
 year: 2026
 icon: diamond

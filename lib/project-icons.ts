@@ -8,6 +8,7 @@ export const PROJECT_ICONS = [
   'cpu',
   'credit-card',
   'dental',
+  'device-gamepad-2',
   'diamond',
   'folder',
   'gas-station',

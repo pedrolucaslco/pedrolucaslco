@@ -1,0 +1,13 @@
+title: { pt: "Jogos de sofá", en: "Couch Games" }
+summary:
+  pt: "Hub de minigames para 1 a 8 pessoas na mesma tela, direto no navegador."
+  en: "Minigame hub for 1 to 8 people on the same screen, right in the browser."
+type: game
+year: 2026
+icon: device-gamepad-2
+featured: false
+draft: false
+stack: ["JavaScript", "WebGL2", "Canvas 2D", "Playwright"]
+links:
+  - { label: "Demo", url: "https://pedrolucaslco.github.io/couch-games/" }
+  - { label: "GitHub", url: "https://github.com/pedrolucaslco/couch-games" }

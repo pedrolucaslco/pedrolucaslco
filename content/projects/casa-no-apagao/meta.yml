@@ -9,6 +9,7 @@ featured: false
 draft: false
 stack: ["JavaScript", "Canvas 2D", "Playwright"]
 links:
+  - { label: "Demo", url: "https://pedrolucaslco.github.io/casa-no-apagao/" }
   - { label: "GitHub", url: "https://github.com/pedrolucaslco/casa-no-apagao" }
 cover: cover.jpg
 coverAlt:

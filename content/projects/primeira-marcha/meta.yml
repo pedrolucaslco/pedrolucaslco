@@ -9,6 +9,7 @@ featured: false
 draft: false
 stack: ["Three.js", "JavaScript", "ES Modules"]
 links:
+  - { label: "Demo", url: "https://pedrolucaslco.github.io/primeira-marcha/" }
   - { label: "GitHub", url: "https://github.com/pedrolucaslco/primeira-marcha" }
 cover: cover.jpg
 coverAlt:
